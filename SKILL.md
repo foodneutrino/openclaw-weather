@@ -8,8 +8,17 @@ A collection of local AI skills that fetch structured data from external service
 
 Fetches current conditions and multi-day forecasts via [Open-Meteo](https://open-meteo.com/) (no API key required).
 
-**Location:** `openclaw-weather/`
-**Run:** `uv run src/skill.py <subcommand>`
+## Execution
+Run this skill using the pre-built environment:
+```bash
+uv run --project /app/openclaw-weather/src skill.py <global flags> <subcommand>
+```
+
+### Gloabl Options
+
+| Flag | Default | Description |
+|------|---------|-------------|
+| `--units` | `fahrenheit` | `fahrenheit` or `celsius` |
 
 ### Subcommands
 
@@ -23,7 +32,6 @@ Fetches current conditions and multi-day forecasts via [Open-Meteo](https://open
 | Flag | Default | Description |
 |------|---------|-------------|
 | `--location / -l` | *(required)* | City or place name |
-| `--units` | `fahrenheit` | `fahrenheit` or `celsius` |
 | `--days / -d` | `3` | Forecast days (forecast only, max 16) |
 
 ### Examples
